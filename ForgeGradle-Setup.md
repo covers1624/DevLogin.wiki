@@ -10,7 +10,7 @@ Step 2:
 Add runtime dependency:
 ```groovy
 dependencies {
-    runtimeClasspath 'net.covers1624:DevLogin:0.1.0'
+    runtimeClasspath 'net.covers1624:DevLogin:0.1.0.2'
 }
 ```
 Step 3:
