@@ -7,3 +7,4 @@ Installation:
 - [NeoGradle](https://github.com/covers1624/DevLogin/wiki/NeoGradle)
 - [Fabric-Loom](https://github.com/covers1624/DevLogin/wiki/Fabric%E2%80%90Loom)
 - [Quilt-Loom](https://github.com/covers1624/DevLogin/wiki/Quilt%E2%80%90Loom)
+- [Architectury-Loom](https://github.com/covers1624/DevLogin/wiki/Architectury%E2%80%90Loom)
