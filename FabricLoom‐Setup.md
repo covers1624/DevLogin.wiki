@@ -17,7 +17,7 @@ dependencies {
 Step 3:
 Add run configuration:
 ```groovy
-minecraft {
+loom {
     runs {
         clientLogin {
             client()
