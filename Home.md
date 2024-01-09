@@ -4,6 +4,5 @@ Releases and version numbers can be found [over here on Maven](https://nexus.cov
 
 Installation:
 - [ForgeGradle](https://github.com/covers1624/DevLogin/wiki/ForgeGradle-Setup)
-- Fabric. //TODO
-- Architectury. //TODO
-- Others. // TODO
+- [NeoGradle](https://github.com/covers1624/DevLogin/wiki/NeoGradle‐Setup)
+- [Fabric-Loom](https://github.com/covers1624/DevLogin/wiki/FabricLoom‐Setup)
