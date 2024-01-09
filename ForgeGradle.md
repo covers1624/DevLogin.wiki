@@ -22,8 +22,15 @@ minecraft {
         clientAuth {
             parent runs.client
             main 'net.covers1624.devlogin.DevLogin'
+            
+            // Apply only 1 of the following
+            // Pull launch target from existing 'client' run config 'main'
+            // this is the recommended method of setting 'launch_target'
             args '--launch_target', '{LAUNCH_TARGET}'
             lazyToken("LAUNCH_TARGET", { runs.client.main })
+
+            // Manually set launch target | fallback method for if the above does not work
+            args '--launch_target', 'net.minecraftforge.bootstrap.ForgeBootstrap'
         }
     }
 }
