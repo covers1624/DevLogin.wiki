@@ -4,9 +4,7 @@ Add maven repository:
 <details>
 
 <summary>
-
 groovy [_build.gradle_]
-
 </summary>
 
 ```groovy
