@@ -3,7 +3,7 @@ Add maven repository:
 
 <details>
 
-<summary>groovy</summary>
+<summary>groovy (build.gradle)</summary>
 
 ```groovy
 repositories {
@@ -15,7 +15,7 @@ repositories {
 
 <details>
 
-<summary>kotlin</summary>
+<summary>kotlin (build.gradle.kts)</summary>
 
 ```kts
 repositories {
@@ -30,7 +30,7 @@ Add runtime dependency:
 
 <details>
 
-<summary>groovy</summary>
+<summary>groovy (build.gradle)</summary>
 
 ```groovy
 dependencies {
@@ -42,7 +42,7 @@ dependencies {
 
 <details>
 
-<summary>kotlin</summary>
+<summary>kotlin (build.gradle.kts)</summary>
 
 ```kts
 dependencies {
@@ -57,7 +57,7 @@ Add run configuration:
 
 <details>
 
-<summary>groovy</summary>
+<summary>groovy (build.gradle)</summary>
 
 ```groovy
 loom {
@@ -76,7 +76,7 @@ loom {
 
 <details>
 
-<summary>kotlin</summary>
+<summary>kotlin (build.gradle.kts)</summary>
 
 ```kts
 loom {
