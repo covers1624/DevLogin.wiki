@@ -3,7 +3,7 @@ Add maven repository:
 
 <details>
 
-<summary> groovy [_build.gradle_] </summary>
+<summary>groovy (build.gradle)</summary>
 
 ```groovy
 repositories {
@@ -60,21 +60,11 @@ Add run configuration:
 <summary>groovy (build.gradle)</summary>
 
 ```groovy
-minecraft {
-    runs {
-        clientAuth {
-            parent runs.client
-            main 'net.covers1624.devlogin.DevLogin'
-            
-            // Apply only 1 of the following
-            // Pull launch target from existing 'client' run config 'main'
-            // this is the recommended method of setting 'launch_target'
-            args '--launch_target', '{LAUNCH_TARGET}'
-            lazyToken('LAUNCH_TARGET', { runs.client.main })
-
-            // Manually set launch target | fallback method for if the above does not work
-            args '--launch_target', 'net.minecraftforge.bootstrap.ForgeBootstrap'
-        }
+runs {
+    clientAuth {
+        configure('client')
+        mainClass = 'net.covers1624.devlogin.DevLogin'
+        programArguments '--launch_target', 'cpw.mods.bootstraplauncher.BootstrapLauncher'
     }
 }
 ```
@@ -86,21 +76,11 @@ minecraft {
 <summary>kotlin (build.gradle.kts)</summary>
 
 ```kts
-minecraft {
-    runs {
-        clientAuth {
-            parent(runs.client)
-            main = "net.covers1624.devlogin.DevLogin"
-            
-            // Apply only 1 of the following
-            // Pull launch target from existing 'client' run config 'main'
-            // this is the recommended method of setting 'launch_target'
-            args.addAll("--launch_target", "{LAUNCH_TARGET}")
-            lazyToken("LAUNCH_TARGET", { runs.client.main })
-
-            // Manually set launch target | fallback method for if the above does not work
-            args.addAll("--launch_target", "net.minecraftforge.bootstrap.ForgeBootstrap")
-        }
+runs {
+    clientAuth {
+        configure("client")
+        mainClass = "net.covers1624.devlogin.DevLogin"
+        programArguments.addAll("--launch_target", "cpw.mods.bootstraplauncher.BootstrapLauncher")
     }
 }
 ```
