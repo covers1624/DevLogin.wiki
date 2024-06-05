@@ -1,10 +1,10 @@
-DevLogin is integrated into NeoGradle starting from version 7.0.138+.
+DevLogin is integrated into NeoGradle starting from version 7.0.139+.
 
 [For more details, refer to their documentation.](https://github.com/neoforged/NeoGradle/blob/NG_7.0/README.md#devlogin-1)
 
 <details>
 
-<summary>For NeoGradle 7.0.137 (or older)</summary>
+<summary>For NeoGradle 7.0.138 (or older)</summary>
 
 Step 1:
 Add maven repository:
