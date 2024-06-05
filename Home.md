@@ -4,7 +4,7 @@ Releases and version numbers can be found [over here on Maven](https://nexus.cov
 
 Installation:
 - [ForgeGradle](https://github.com/covers1624/DevLogin/wiki/ForgeGradle)
-- [NeoGradle](https://github.com/neoforged/NeoGradle/blob/NG_7.0/README.md#devlogin-1) provides built-in support starting from v7.0.138+.
+- [NeoGradle](https://github.com/neoforged/NeoGradle/blob/NG_7.0/README.md#devlogin-1) provides built-in support starting from v7.0.139+.
     - For older versions, [refer to the here](https://github.com/covers1624/DevLogin/wiki/NeoGradle).
 - [ModDevGradle](https://github.com/covers1624/DevLogin/wiki/ModDevGradle)
 - [Fabric-Loom](https://github.com/covers1624/DevLogin/wiki/Fabric%E2%80%90Loom)
