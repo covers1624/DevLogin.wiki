@@ -81,7 +81,7 @@ minecraft {
             lazyToken('LAUNCH_TARGET', { runs.client.main })
 
             // Manually set launch target | fallback method for if the above does not work
-            args '--launch_target', 'net.minecraftforge.bootstrap.ForgeBootstrap'
+            args '--launch_target', 'cpw.mods.bootstraplauncher.BootstrapLauncher'
         }
     }
 }
@@ -107,7 +107,7 @@ minecraft {
             lazyToken("LAUNCH_TARGET", { runs.client.main })
 
             // Manually set launch target | fallback method for if the above does not work
-            args.addAll("--launch_target", "net.minecraftforge.bootstrap.ForgeBootstrap")
+            args.addAll("--launch_target", "cpw.mods.bootstraplauncher.BootstrapLauncher")
         }
     }
 }
