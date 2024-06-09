@@ -64,7 +64,7 @@ runs {
     clientAuth {
         configure('client')
         mainClass = 'net.covers1624.devlogin.DevLogin'
-        programArguments '--launch_target', 'cpw.mods.bootstraplauncher.BootstrapLauncher'
+        programArguments '--launch_target', 'net.minecraftforge.bootstrap.ForgeBootstrap'
     }
 }
 ```
@@ -80,7 +80,7 @@ runs {
     clientAuth {
         configure("client")
         mainClass = "net.covers1624.devlogin.DevLogin"
-        programArguments.addAll("--launch_target", "cpw.mods.bootstraplauncher.BootstrapLauncher")
+        programArguments.addAll("--launch_target", "net.minecraftforge.bootstrap.ForgeBootstrap")
     }
 }
 ```
