@@ -36,7 +36,7 @@ Add runtime dependency:
 
 ```groovy
 dependencies {
-    localRuntime 'net.covers1624:DevLogin:0.1.0.3'
+    localRuntime 'net.covers1624:DevLogin:0.1.0.5'
 }
 ```
 
@@ -48,7 +48,7 @@ dependencies {
 
 ```kts
 dependencies {
-    localRuntime("net.covers1624:DevLogin:0.1.0.3")
+    localRuntime("net.covers1624:DevLogin:0.1.0.5")
 }
 ```
 
