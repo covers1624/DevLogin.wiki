@@ -1,3 +1,11 @@
+DevLogin is integrated into ModDevGradle starting from version 2.0.63-beta+.
+
+[For more details, refer to their documentation.](https://github.com/neoforged/ModDevGradle/tree/main?tab=readme-ov-file#using-authenticated-minecraft-accounts)
+
+<details>
+
+<summary>For ModDevGradle 2.0.62-beta (or older)</summary>
+
 Step 1:
 Add maven repository:
 
@@ -88,5 +96,7 @@ minecraft {
     }
 }
 ```
+
+</details>
 
 </details>
